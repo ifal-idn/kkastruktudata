@@ -1,0 +1,18 @@
+
+nilai_siswa = [85, 90, 78, 92, 88]
+
+
+nilai_siswa.append(95)
+
+
+print("nilai siswa:", nilai_siswa)
+
+koordinat = (10.5, 20.3)
+
+
+print ("koordinat:", koordinat)
+siswa = {"nama": "Nisa",
+         "kelas": "10C",
+         "nilai": 88
+         }
+        
